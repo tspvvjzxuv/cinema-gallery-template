@@ -1,0 +1,2 @@
+These font files are subsets of Source Serif 4 (Adobe, SIL Open Font License)
+and Outfit (Outfitio, SIL Open Font License). See https://scripts.sil.org/OFL.
